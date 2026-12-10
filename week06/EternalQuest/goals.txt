@@ -1,0 +1,3 @@
+0
+SimpleGoal: Read a book | I have to finish at least one book a month throughout 2027 | 50 | False
+ChecklistGoal:Knowledge|Read ten books.|50|12|100|0
