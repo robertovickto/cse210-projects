@@ -14,6 +14,8 @@ public class EternalGoal: Goal
 
     }
 
+    // Methods
+
     public override int RecordEvent()
 
     {
