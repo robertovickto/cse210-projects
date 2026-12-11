@@ -36,7 +36,7 @@ public class EternalGoal: Goal
 
     {
 
-        return $"EternalGOal : {_shortName} | {_description} | {_points}";
+        return $"EternalGoal: {_shortName} | {_description} | {_points}";
 
     }
     

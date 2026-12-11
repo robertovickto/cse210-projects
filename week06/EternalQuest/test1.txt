@@ -1,0 +1,7 @@
+0
+SimpleGoal: Run a marathon | Finish a full marathon | 1000 | False
+SimpleGoal: Write a book | Publish my first book | 800 | False
+EternalGOal : Read scriptures | Read for ten minutes | 100
+EternalGOal : Exercise | Work out for thirty minutes | 50
+ChecklistGoal:Attend the temple|Go to the temple 10 times this year|50|10|500|0
+ChecklistGoal:Call family|Call a family member every day|20|100|300|0
